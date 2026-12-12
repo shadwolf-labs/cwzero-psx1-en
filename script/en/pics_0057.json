@@ -1,0 +1,12 @@
+{
+ "_note": "Battle screen word pictures, archive file 57 (tools/wordpics.py). Picture 0 = 始め!/決着/勝利/負け, each English word drawn in the Japanese word's own box (how the game cuts the picture is not known yet; not yet seen on screen).",
+ "16": "Key Item",
+ "17": "Life Up",
+ "18": "Stage Map",
+ "19": "SP Stock",
+ "20": "Sub Weapon",
+ "0.start": "FIGHT!",
+ "0.end": "FINISH",
+ "0.win": "WIN",
+ "0.lose": "LOSE"
+}

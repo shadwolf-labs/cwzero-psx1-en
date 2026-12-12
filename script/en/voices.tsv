@@ -1,0 +1,704 @@
+# English-only copy of script/full/voices.tsv (the Japanese column is left empty: it is the game's text)
+# Voice subtitles. track (tNNN; duplicates of a track listed in docs/progress.md use it), start, end (seconds from
+# the track start, from Whisper; to fine-tune in review), Japanese (Whisper consensus, corrected), English.
+# " / " = line break on screen.
+t001	0.99	5.27		We'll meet Zero again somewhere in this vast universe.
+t001	5.40	9.80		Let him fight until he finds what he's looking for.
+t001	9.91	11.93		That is the destiny of Zero and of us all.
+t001	13.25	20.57		If we don't, it will affect his future, and Earth's... / no, the whole universe's future.
+t001	22.53	25.10		I swear it under my flag:
+t001	25.23	28.23		to welcome Zero as a friend, and to fight him as one.
+t001	30.39	35.45		All right! To the sea of freedom! Arcadia, launch!
+t001	41.31	47.05		Harlock's long, hard journey had only just begun.
+t001	47.20	52.73		The great shadow had shown only a glimpse of itself.
+t001	54.01	59.37		It would mean going on through the suffering and death / of many people,
+t001	60.07	68.23		and become a fight that would last for generations, / something not even Harlock knew yet.
+t001	70.23	75.25		But that can wait. Their time is endless.
+t001	76.01	80.47		As long as they never give up their dreams, / that time will surely come.
+t001	81.35	85.25		For time never betrays a dream.
+t001	86.45	93.63		And today, too, Harlock and his friends live free / on the sea of stars, under the skull and crossbones.
+t012	87.65	96.40		Zero, I live in this universe with all I have. / And you fight in it with all you have.
+t012	96.51	101.07		Let us live fully, and die fully. Isn't that enough?
+t024	4.04	6.50		Huh? Something's been left here.
+t024	10.76	11.70		This is...!
+t024	11.80	14.10		A Cosmo Dragoon...
+t024	14.20	15.88		Number Zero!
+t024	17.94	21.32		You're giving the Warrior's Gun back to me?
+t024	23.12	23.70		Thank you.
+t024	30.16	30.88		Thank you...
+t024	30.88	31.40		Right!
+t024	31.48	34.90		Fire Dragon, launch!
+t024	34.98	35.94		Beyond the sea!
+t024	41.45	45.99		Technologia is where the will of people / is sent out to the sea of stars.
+t024	46.10	51.50		From there, Zero's new story begins.
+t024	52.09	54.67		Truth... One with a will of steel
+t024	55.41	59.23		will surely accomplish what he must do.
+t024	60.39	64.79		To which sea of stars Zero went after this,
+t024	65.39	69.20		whether he was able to meet Harlock again,
+t024	69.33	74.95		and what fate he met, no one knows.
+t024	76.29	79.31		But this much is certain:
+t024	79.40	86.97		Zero will live by his own beliefs, / and die by his own beliefs.
+t025	3.85	6.29		What on earth is going on with this Galaxy Railway?
+t025	7.47	13.17		That Galaxy Railway is an imitation, / a fake built by the Metanoids.
+t025	14.41	16.01		Harlock.
+t025	17.03	18.75		Welcome, Zero.
+t025	22.30	26.30		It's been a long time. I've been looking for you, Harlock.
+t025	27.80	33.74		The Metanoids meant to use this as camouflage / to get into Technologia.
+t025	34.98	39.16		I was going to destroy it, / but thanks to you there's no need now.
+t025	39.64	41.70		Metanoids?
+t025	41.88	44.06		You mean the ones inside the Galaxy Railway?
+t025	45.48	45.84		Yes.
+t025	47.36	50.16		So things I know nothing of are happening in space?
+t025	51.80	54.64		That's what Tochiro and Emeraldas were saying, too.
+t025	55.76	57.92		Earth isn't the only place that is changing.
+t025	59.88	64.10		In this great universe, a vast, dark shadow / has begun to move.
+t025	64.52	69.28		And the Machine People and the Metanoids / are only the beginning?
+t025	70.30	72.12		Yes, exactly.
+t025	72.20	76.88		Zero, won't you fight alongside us once again?
+t025	78.34	81.48		As in the days when you flew that skull fleet emblem.
+t025	84.02	86.76		I'm beginning to understand what you're all saying.
+t025	88.92	92.00		But that's a different matter.
+t025	92.92	95.14		I came here to defeat you.
+t025	96.10	100.60		We both knew we'd have to settle this someday.
+t025	101.86	105.02		I see. So that's your answer.
+t025	105.70	108.24		No, I'll find my answer now!
+t027	0.79	3.17		You win, Harlock.
+t027	3.30	5.50		Finish me.
+t027	6.51	8.53		Why do you fight, Zero?
+t027	10.13	12.93		Fighting is all I have left.
+t027	14.39	19.43		I've lost everything. Earth is the last hope I have.
+t027	20.97	23.33		If I abandon Earth now, what becomes of it?
+t027	24.81	28.65		Zero, we haven't abandoned Earth either.
+t027	30.31	31.41		What do you mean?
+t027	33.05	41.05		Maybe not the Earth of today. But in the far future, / a day will come to fight for a new hope and protect it.
+t027	42.41	46.59		That's why we are building the Arcadia.
+t027	49.92	53.24		Right now, I have no room in my heart for that.
+t027	55.02	59.76		I see. There's still a gap between you and me.
+t027	61.38	63.38		For now, let's part ways without a word.
+t027	64.92	67.98		Harlock, are you taking pity on me?
+t027	69.44	80.12		Not at all. I believe you and I must fight / to our hearts' content. As rivals... no, as friends.
+t027	82.26	83.68		Harlock.
+t027	84.90	87.94		I won't hold back next time we meet.
+t027	88.86	90.20		Nor will I.
+t028	23.81	26.19		The battleship Fire Dragon.
+t028	26.75	33.21		The Fire Dragon is a great battleship that has come / through countless battles with Zero.
+t028	34.35	37.99		It carries three triple triangle shock cannons,
+t028	38.35	42.20		twin horizontal Wave-Motion Guns in the bow,
+t028	42.35	48.17		and twin horizontal Wave-Motion Engines aft / for long-range voyages,
+t028	48.55	52.99		plus a space-time 3D radar that can even find / submerged ships.
+t028	54.53	59.09		It is also armed with many missiles / and small pulse lasers.
+t028	59.95	65.09		Its firepower is more than any ordinary battleship / can match.
+t019	0.00	3.42		I don't care if they call me the Machine People's dog.
+t019	3.50	9.90		Rather than let someone else beat Harlock, / I'll beat him with my own hands.
+t019	10.54	15.64		That's all I live for now. It's my creed.
+t019	17.36	19.94		It's all I can do now.
+t019	20.88	24.74		Earth, the Machine People... I don't know / if this is right.
+t019	25.98	28.98		But I'm sure I'll find the answer.
+t019	29.74	32.52		I set out believing that.
+t019	33.40	35.56		Fire Dragon, prepare to launch.
+t019	36.16	37.16		Start the engines!
+t019	48.49	50.79		The battleship Fire Dragon.
+t019	51.51	57.45		The Fire Dragon is a great battleship that has come / through countless battles with Zero.
+t019	58.25	62.20		It carries three triple triangle shock cannons,
+t019	62.35	65.11		twin horizontal Wave-Motion Guns in the bow,
+t019	65.51	70.77		and twin horizontal Wave-Motion Engines aft / for long-range voyages,
+t019	71.29	75.89		plus a space-time 3D radar that can even find / submerged ships.
+t019	76.97	81.43		It is also armed with many missiles / and small pulse lasers.
+t019	82.71	87.63		Its firepower is more than any ordinary battleship / can match.
+t019	90.61	95.99		First, I'll gather information. Our destination: / Gun Frontier, on Planet Heavy Melder.
+t019	97.13	99.03		Fire Dragon, launch!
+t030	0.68	3.30		What are you playing at, Emeraldas?!
+t030	3.40	9.90		Tochiro and you both could have beaten me / if you'd wanted to!
+t030	10.04	14.12		Why won't you fight me for real? Is it pity?!
+t030	14.88	20.90		No. I would never do such a thing to a true warrior.
+t030	21.10	22.80		I only want you to understand...
+t030	22.92	26.26		Enough! Both of you, get out of my sight!
+t030	27.12	28.60		He didn't understand...
+t030	28.70	29.16		Shut up!
+t030	34.06	36.10		What a pity.
+t030	36.20	38.70		Let me tell you just one thing.
+t030	38.82	40.88		Harlock is on Technologia.
+t030	41.30	42.44		Technologia?
+t030	42.50	47.26		That planet with absolute air control, / where even the Earth forces can't touch it?!
+t030	48.06	53.20		Yes. The armored planet they call the heart of space.
+t030	53.32	58.18		Even your ship couldn't land there safely.
+t030	59.10	59.76		Tch!
+t030	64.44	68.70		We couldn't persuade Zero, could we, Tochiro?
+t030	68.80	74.16		No. I thought meeting us might help a little.
+t030	74.74	77.70		Maybe Harlock can...
+t030	78.28	82.02		Now Zero has to realize it by himself.
+t030	83.56	85.78		A sad fate.
+t030	86.20	93.08		There's still a chance. I'm sure there's something / we can do for Zero, Emeraldas.
+t031	7.77	11.93		This is a Metanoid space battleship.
+t031	13.87	28.57		Metanoids: metal-celled life forms that evolved / from origins wholly unlike humankind's, / with hearts built like helium-3 fusion reactors.
+t031	29.97	36.29		Where they came from, and what they intend / in this humanoid galaxy...
+t031	36.99	39.17		few know.
+t031	42.33	43.77		A rough welcome.
+t031	44.29	47.65		All hands, battle stations. Condition one.
+t031	48.49	50.93		Guns and torpedoes! Begin the counterattack.
+t031	51.31	53.55		Main guns, shock cannons, fire!
+t031	57.15	57.79		Fire!
+t031	78.40	81.26		Right, pirate tradition: we board them.
+t031	82.28	85.00		Let's go aboard and see who picked this fight.
+t031	86.08	89.12		I'm busy. Captain, I'll leave it to you.
+t032	8.60	13.80		I AM BATTLE ANALYZER. I MUST FIND YAMATO.
+t032	18.46	26.00		I MUST GO TO THE LARGE MAGELLANIC CLOUD.
+t032	27.18	33.68		WHERE IS YAMATO?
+t032	36.37	40.00		YAMATO...
+t032	62.82	63.60		BROTHER!
+t032	74.30	83.72		BROTHER...
+t033	2.85	6.55		So Zero has come out after all...
+t033	7.53	14.60		Yes. Sooner or later, Zero was bound / to stand in our way.
+t033	14.77	17.69		What matters is what we can do for him as friends.
+t033	19.95	27.60		Space is the great frontier of freedom. But some / are scheming in the shadow of that freedom.
+t033	27.75	32.73		Once he knows that, he'll understand / what he truly must do.
+t033	34.63	40.23		Let him fight until he finds what he's looking for. / That is the destiny of Zero and of us all.
+t033	41.43	42.25		Right.
+t033	43.71	49.29		Space is endless, and full of strong enemies. / Even we may not always come through unharmed.
+t033	51.75	55.71		The Warrior's Gun will need improving from now on.
+t033	56.55	63.27		I'll have to make it a gun the universe can be / proud of, strong enough to drop a machine man / in one shot.
+t033	65.25	77.55		Yes. But it'll be all right, Tochiro. Time never / betrays a dream. Under our flag, we'll keep fighting / for freedom.
+t034	0.50	6.80		Welcome, Zero. I'll be taking Tochiro back.
+t034	6.86	12.36		He is the one person this Emeraldas... / no, the one person I need.
+t034	13.26	15.20		Emeraldas.
+t034	15.30	17.20		You know very well.
+t034	17.36	19.16		I now lead Earth's punitive force.
+t034	20.42	23.50		That's why I must capture you.
+t034	24.66	27.70		Call me the Machine People's dog if you like.
+t034	27.84	31.28		It's the only way I have left to live.
+t034	32.02	36.50		Don't these ruins strike you as strange?
+t034	36.64	39.32		A civilization once flourished here, long ago.
+t034	40.68	45.80		But now it's all gone without a trace,
+t034	45.96	48.90		a land where creatures of darkness crawl.
+t034	50.14	55.48		This is Earth, in the not-so-distant future.
+t034	55.96	58.60		So what?
+t034	58.72	60.80		These ruins have nothing to do with me now!
+t034	62.08	69.52		So you never understood why Tochiro brought you / to me.
+t034	70.06	73.88		I don't need to understand! Here I come, Emeraldas!
+t034	74.60	78.02		Then so be it.
+t013	5.99	8.13		Warrius Zero, coming in.
+t013	11.54	15.04		Warrius Zero, commander of Earth's independent fleet, / reporting.
+t013	15.72	19.40		Hm. I called you here for one reason.
+t013	19.94	26.70		Humankind lost its war against us Machine People / and came under our rule.
+t013	28.06	33.82		You understand the old Earth forces are under / our command as well.
+t013	34.96	35.62		Yes.
+t013	36.64	41.14		And so I am giving you a new mission.
+t013	42.12	50.36		Go and hunt down Harlock and the other outlaws / who betrayed Earth and keep committing piracy.
+t013	51.08	53.20		M-me, sir?
+t013	54.22	60.66		Yes. I hear that long ago you fought / alongside Harlock.
+t013	61.56	65.88		That skull fleet emblem dates from that time, no?
+t013	66.82	71.94		A perfect mission for one who knows Harlock so well.
+t013	72.76	77.42		Surely you won't tell me you can't do it.
+t013	81.27	82.21		Understood.
+t013	83.13	89.43		Hm. I'll give you a fleet and a Machiners corps.
+t013	89.63	92.43		What am I supposed to do with a fleet of robots?
+t013	92.49	94.39		Did you say something?
+t013	94.50	98.05		No, sir. I'll go hunt down Harlock and his pirates.
+t013	99.19	99.93		Wait.
+t013	102.49	106.83		Well? Why not take a machine body yourself?
+t013	107.63	114.37		Then you'd need no part of this hunt, and you'd get / eternal life for free.
+t013	115.67	120.03		With your skill, you could become my adjutant.
+t013	120.91	124.20		Well? It's not a bad offer.
+t013	124.33	125.51		Excuse me, sir.
+t013	126.57	129.57		Hmph. A tough one.
+t013	130.79	133.81		Oh well. Good riddance.
+t013	134.41	144.57		The Earth to come, evolving through mechanization / into the finest city planet, has no need / for flesh-and-blood humans.
+t035	3.85	7.03		Where are you? Oh, here you are.
+t035	7.67	9.97		Hey, Emeraldas.
+t035	11.67	17.09		I am setting out on a journey. / Please tune up the Emeraldas for me.
+t035	18.53	25.03		The Emeraldas still isn't complete. There are parts / of her today's humans can't understand.
+t035	25.67	30.33		If I'm to fix her perfectly, / I'll have to figure those out too.
+t035	30.93	38.31		For that, I must uncover the mystery of how / the Emeraldas was built, by my own strength.
+t035	39.41	46.47		That means looking into the world of shadows. / It'll be very dangerous, Emeraldas.
+t035	47.47	53.69		I know, Tochiro. I'm going prepared for that.
+t035	55.49	62.81		Ah, don't worry, Emeraldas. We're still young. / We'll find it for sure.
+t035	63.67	70.40		And then I'll fix the Emeraldas completely. / Yes, everything will work out.
+t035	70.49	76.01		If you never give up a dream, it always comes true.
+t035	77.27	79.63		That's right, Tochiro.
+t036	0.76	6.00		Out in space, I've come to see some things.
+t036	6.10	12.70		I understand there can be no peace on Earth / without peace in space.
+t036	12.88	15.98		But I can't yet see how great an enemy / the shadow is,
+t036	18.88	22.00		or even whether it truly is an enemy.
+t036	23.66	28.50		Nor do I know who my true enemy is.
+t036	30.28	34.60		Then let's search for it together.
+t036	34.70	41.24		You still wear that skull fleet emblem because you / haven't forgotten when we fought and dreamed together.
+t036	43.24	51.10		I parted ways with you once. I can't go with you.
+t036	51.26	53.36		I'll search by my own beliefs,
+t036	54.22	59.08		aiming for the day I can raise this skull / over the universe without shaming it.
+t036	67.08	69.04		I was able to stay true to my beliefs.
+t037	5.11	19.83		Metanoids: metal-celled life forms that evolved / from origins wholly unlike humankind's, / with hearts built like helium-3 fusion reactors.
+t037	21.21	30.33		Where they came from, and what they intend in this / humanoid galaxy, few know.
+t037	50.80	54.26		Attacking the Emeraldas...
+t037	54.40	59.42		Very well. I'll accept the invitation.
+t038	2.97	6.37		Zero's fleet moves badly. What's going on?
+t038	7.69	10.80		Looks like that fleet's on robot autopilot.
+t038	10.87	14.11		They can't process our tactics, so they can't keep up.
+t038	15.61	19.49		Lawless pirate tactics. No robot can understand them.
+t038	19.60	24.80		But Zero himself must be handling the Fire Dragon.
+t038	24.93	27.15		As expected. Good moves.
+t038	29.57	31.55		It's been a long time, Harlock.
+t038	31.70	33.17		Zero.
+t038	34.39	38.29		You know I've come to capture you / on Earth's orders.
+t038	39.55	45.87		Yes. But your robot fleet can't sink the Arcadia.
+t038	46.59	48.91		Then I'll sink her if I have to ram her.
+t038	50.19	55.30		Zero, if the Fire Dragon and the Arcadia keep / fighting, neither will come out unscathed.
+t038	55.39	59.41		It's simply pointless.
+t038	60.83	63.73		All right. One on one, then.
+t038	63.80	66.63		Harlock, come to my ship.
+t038	68.09	70.63		Very well. Just what I wanted.
+t039	1.41	9.80		MUST FIND YAMATO QUICKLY. ONLY 2 DAYS LEFT / UNTIL BATTLE ANALYZER SHUTS DOWN.
+t039	9.91	16.81		WHERE SHOULD I GO? MY NAVIGATION GYRO / IS BROKEN TOO.
+t039	24.08	26.36		The battleship Fire Dragon.
+t039	27.10	33.08		The Fire Dragon is a great battleship that has come / through countless battles with Zero.
+t039	34.58	41.40		It carries three triple triangle shock cannons, / and twin horizontal Wave-Motion Guns in the bow,
+t039	42.56	47.86		and twin horizontal Wave-Motion Engines aft / for long-range voyages,
+t039	48.76	53.30		plus a space-time 3D radar that can even find / submerged ships.
+t039	54.84	59.46		It is also armed with many missiles / and small pulse lasers.
+t039	60.22	65.38		Its firepower is more than any ordinary battleship / can match.
+# t040 (prologue scroll): not subtitled, the scroll pictures themselves are English (tools/titlepics.py)
+#t040	0.00	4.70	?????????????????	Space is vast, and the eternal flow of time / is endless.
+#t040	4.88	10.06	???????????????????????	The twinkling stars shone beautifully, / even for a single moment.
+#t040	11.42	16.52	??????????????????????	On that sea of stars, people lived, / believing in tomorrow.
+#t040	18.34	21.94	???????????????????	But the fire of war never went out.
+#t040	22.00	28.54	???????????????????????????????	On the path of the future, that fire could grow / into a great blaze.
+#t040	29.88	37.08	??????????????????????????????????????	And few noticed that, in its shadow, / an even greater shadow was drawing near.
+#t040	40.28	47.40	?????????????????????????????	This is a story of the many young people who, / believing in tomorrow, set out on the sea of space
+#t040	47.52	51.06	????????????????	in the Great Space Frontier era of freedom, / lawlessness and new worlds:
+#t040	51.54	58.02	???????????????????????????	a story of love, hope and friendship.
+t041	2.20	6.16		I am Emeraldas. Space is vast.
+t041	6.30	11.50		In it, I have met many people.
+t041	12.70	15.44		Some of them I will never meet again.
+t041	17.24	23.94		But when those bound by the thread of fate meet, / it happens on rails already laid.
+t041	25.64	27.32		There is no chance in it.
+t041	37.10	45.90		The Galaxy Railway. Behind its steam-locomotive look, / it holds every latest device:
+t041	46.18	52.06		an ultra-modern space train guarded by / an infinite-space track barrier.
+t041	52.98	57.98		It is said to carry you to a planet that gives / machine bodies for free,
+t041	58.10	62.74		yet no one who boarded it has ever come back.
+t042	0.94	3.44		You destroyed the ruins, didn't you?
+t042	3.60	6.92		To destroy some evidence?
+t042	10.53	15.93		Was it you, perhaps, who destroyed this planet itself / in ancient times?
+t042	20.15	21.35		And if it was?
+t042	23.11	28.49		The writing in these ruins closely resembles / the ancient space-time script of the Emeraldas.
+t042	31.81	36.53		Were you, the darkness, involved in the mystery / of how the Emeraldas was built?
+t042	37.93	43.87		If you want to know that secret, / join us in the darkness.
+t042	46.23	50.85		I show no mercy to those who defy me.
+t042	52.49	54.65		Nor will I ever bow to you.
+t042	55.73	62.81		Least of all will I forgive you, who destroy / civilizations to keep your rule!
+t043	0.00	1.70		I am Emeraldas.
+t043	3.82	8.22		The sea of space spreading before me / was endlessly vast,
+t043	8.30	11.98		and the glittering stars, too, were countless.
+t043	14.68	18.04		Fighting within the wheel of fate, wounded,
+t043	18.10	21.18		I still stand against my destiny.
+t043	23.34	28.20		Because of that, I may come to be called a witch.
+t043	33.65	35.29		If you call me a witch,
+t043	35.40	43.30		then until the fire of my life burns out,
+t043	43.40	45.68		I am a free woman, wandering space.
+t043	53.05	54.67		I am Emeraldas.
+t043	54.80	60.05		The undying woman who races, fighting, / across the endless sea.
+t044	0.38	2.96		So you finally understand, Zero.
+t044	3.80	8.70		Tochiro, Emeraldas. I'm sorry.
+t044	8.84	12.82		I knew how you felt, but I couldn't answer you.
+t044	13.34	16.90		It's all right, Zero. Here's a gift from us.
+t044	20.78	24.82		The Fire Dragon?! I thought she'd been destroyed!
+t044	25.52	30.92		I rebuilt her so she runs without any robots. / Your fleet is fine too.
+t044	31.48	35.46		Yes, she's sound. With her you can go anywhere / in space.
+t044	35.60	41.04		After all, the people of Technologia and I / put our hearts into fixing her.
+t044	41.92	49.42		Be careful, Zero. The true shadow is still / hard to see, hidden in the dark of space.
+t044	50.86	56.32		Thank you, Tochiro. Emeraldas. And Harlock.
+t045	6.29	12.29		The Great Space Frontier era: an age of freedom, / lawlessness and new worlds.
+t045	12.40	17.90		The young Harlock and his friends, too, / driven by great conviction,
+t045	18.21	21.45		were building their own ships for the day to come,
+t045	22.23	25.81		roaming the sea of space to hone their skills.
+t045	27.87	35.20		This is the frontier era of their youth, as their names / began to ring out as space pirates:
+t045	35.31	38.74		a story of love, hope and friendship.
+t045	43.03	50.63		Watch yourself. They say a crack pirate-hunting force / has come out from Earth to catch you lot.
+t045	51.21	56.41		The commander's name was... Zero, or something.
+t047	6.56	10.14		You robots! What do you think you're doing?!
+t047	12.00	13.66		Who's there?!
+t047	16.41	20.93		What?! This is my ship! I'm her captain!
+t047	21.15	25.19		You've been relieved, since you never managed / to find Harlock.
+t047	25.30	28.83		And you even let Tochiro escape!
+t047	31.88	33.60		I have no home anymore.
+t047	33.70	37.66		I'm the one who will beat Harlock! Give me back my ship!
+t047	37.72	43.80		Do you know why the crew is nothing but robots?
+t047	44.88	47.12		So the ship can run without you at any time.
+t047	50.23	54.49		And this ship is already mine to command!
+t047	55.01	57.83		Damn! I won't give up my ship!
+t048	3.92	6.46		So you're the master of this ship.
+t048	7.68	9.22		Welcome, Harlock.
+t048	11.08	16.88		Fakes to fight, attacks on my ship... / Were you testing me, Metanoid?!
+t048	18.16	24.12		My name is Helmatia. My sister holds you / in high regard, Harlock.
+t048	25.02	25.62		Your sister?
+t048	26.80	29.18		My sister is Helmazaria.
+t048	29.54	31.60		Helmazaria?
+t048	31.72	37.22		The Holy Mother Knight of Hell? You're the sister / of that undefeated woman warrior?
+t048	38.08	43.40		Yes. My sister says to beware of you humans.
+t048	43.52	47.18		But not I. I don't fear humankind.
+t048	48.04	50.06		The Metanoids are certain to win.
+t048	51.34	53.38		I came to prove it.
+t048	54.44	56.04		Harlock, fight me!
+t049	4.80	9.10		It was the dawn of the Great Frontier era in space.
+t049	9.24	14.28		But Earth was once again repeating / the mistakes of war.
+t049	16.32	21.90		The war between humankind and those called / the Machine People was fierce beyond measure,
+t049	22.02	26.44		and humankind, defeated, bowed before their power.
+t049	28.16	33.50		Those who could not leave Earth / gritted their teeth under that rule,
+t049	33.60	40.02		while those with heart set out on the sea of space, / believing in humankind's tomorrow.
+t049	41.26	51.00		Yes: the rulers and the ruled, / and nothing left but the scars of war.
+t049	51.10	53.76		That is the Earth of today.
+t050	9.13	16.95		Planet Heavy Melder. The largest free port in space, / centered on the Trader Junction.
+t050	18.95	28.19		Every space track, the Galaxy Railway's first of all, / meets here: a great junction where even space / and time cross.
+t050	29.93	36.65		A great frontier swirling with freedom and lawlessness, / which every traveler passes through once.
+t050	37.77	45.45		Here the bold fill out their great dreams and set off / for the unknown ends of space.
+t050	45.60	50.45		Gun Frontier lies there.
+t051	1.76	9.74		Making it here through all that fire... / You're worth your bounty, Harlock.
+t051	10.08	10.76		Who are you?
+t051	12.04	18.78		The name's Heavy Grenadier. I'll make my name / by beating you.
+t051	19.36	21.26		Were those missiles your doing?
+t051	22.32	29.88		Yeah. With the weapons here, I can hit / anyone who comes near.
+t051	30.34	36.62		Mind you, if that was enough to finish you, / Harlock's price wouldn't be worth much.
+t051	37.86	43.82		Just as I thought, you made it here. / You'll be worth beating!
+t051	44.66	47.30		Your strength, leaning on weapons, is nothing much.
+t051	49.22	54.74		That's 'cause you don't know what I can do. / I'll show you!
+t052	1.68	9.84		Making it here through all that fire... / You're worth your bounty, Emeraldas.
+t052	10.00	17.10		The name's Heavy Grenadier. I'll make my name / by beating you!
+t052	18.52	20.50		Were those missiles your doing?
+t052	22.20	29.96		Yeah. With the weapons here, I can hit / anyone who comes near.
+t052	30.62	37.14		Mind you, if that was enough to finish you, / Emeraldas's price wouldn't be worth much.
+t052	38.20	44.24		Just as I thought, you made it here. / You'll be worth beating!
+t052	45.64	49.76		That sounds like trouble. And if I refuse?
+t052	50.30	54.42		Too late for that. I'm gonna take you down!
+t054	1.14	9.26		The Galaxy Railway? Of course. The Galaxy Railway / goes to Technologia. Alone, I could slip in.
+t054	25.68	32.57		What?! The Galaxy Railway is attacking?! / A civilian train? What's going on?!
+t054	44.85	47.33		Damn! The Fire Dragon won't fire back!
+t054	48.11	52.77		Because I destroyed the robots... / I have to stop the Galaxy Railway's attack!
+t055	0.35	16.50		MUST FIND YAMATO QUICKLY. ONLY 15 DAYS LEFT / UNTIL BATTLE ANALYZER SHUTS DOWN.
+t055	16.63	21.35		YAMATO WARPS. I WILL WARP TOO.
+t055	23.25	24.30		Can he really do that?
+t055	29.37	32.45		I WILL WARP.
+t055	32.69	38.15		I WILL WARP.
+t056	5.27	6.87		I am Emeraldas.
+t056	7.00	12.91		I sensed that I must set out toward my own fate.
+t056	14.87	20.11		Part of the reason lay in the mystery of how / the Emeraldas was built.
+t056	23.35	31.23		And I sensed that what waited at the journey's end / would be a battle bound to my wheel of fate.
+t056	33.43	39.79		When I thought of that terrible something ahead, / I felt I would not come through unscathed.
+t056	41.77	46.79		Still, I must go on. That is my destiny.
+t057	7.46	12.62		Forgive me, old friend. This is my destiny.
+t057	12.94	15.48		You think the man you are now has beaten me?
+t057	16.04	16.98		What do you mean?
+t057	17.96	24.32		You'll see. Oh well. Since it's you, / I'll let you catch me for now.
+t057	26.76	30.76		I suppose you won't tell me where Harlock / and the others are.
+t057	31.64	34.72		Emeraldas is on Planet Black City.
+t057	35.80	40.28		Planet Black City? Should you be telling me that?
+t057	41.40	44.20		Don't regret it, Tochiro.
+t057	47.42	51.90		Right. Fire Dragon, launch for Planet Black City!
+t058	5.12	11.22		The Great Space Frontier era: an age of freedom, / lawlessness and new worlds.
+t058	11.40	17.20		The young Emeraldas, too, following her own beliefs,
+t058	17.38	22.34		roamed the sea of space with her beloved ship, / the Emeraldas.
+t058	25.68	30.00		This is the frontier era of Lady Emeraldas's youth:
+t058	30.10	34.34		a story of love, hope and destiny.
+t058	40.67	46.75		Watch yourself. Plenty here are after your life.
+t058	50.11	52.53		Thank you, old man.
+t059	1.80	4.14		I AM BATTLE ANALYZER.
+t059	4.70	8.42		You're not one of this ship's robots. / When did you get in?
+t059	9.98	12.12		IS THIS SHIP YAMATO?
+t059	13.08	15.30		Yamato? That's a legendary space battleship.
+t059	15.42	22.20		This ship does belong to Earth's fleet, / but it isn't Yamato.
+t059	22.88	27.82		IF NOT YAMATO, TAKE ME TO / THE LARGE MAGELLANIC CLOUD.
+t059	28.92	31.78		I've no time for that. Get off my ship.
+t059	32.34	41.06		LARGE MAGELLANIC CLOUD. DO NOT MAKE ME ANGRY.
+t059	43.82	44.72		Calm down.
+t059	49.17	51.51		No choice. Nothing personal.
+t060	5.38	17.90		Zero: I couldn't even protect my family. / So I wanted at least to protect Earth myself.
+t060	18.04	27.28		I've lost everything. Earth is the last hope I have. / If I abandon Earth now, what becomes of it?
+t060	28.94	32.62		Zero, we haven't abandoned Earth either.
+t060	32.70	46.94		Maybe not the Earth of today. But in the far future, / a day will come to fight for a new hope and protect it. / That's why we are building the Arcadia.
+t062	8.03	40.90		I AM A GENIUS OF BATTLE: BATTLE ANALYZER, / CALLED BATTLIZER. YAMATO... MAGELLANIC CLOUD... / I MUST GO TO THE MAGELLANIC CLOUD...
+t063	5.19	6.77		There you are, Tochiro.
+t063	7.13	9.17		Oh, want some ramen?
+t063	10.39	13.63		This place always calms me, Harlock.
+t063	14.47	15.79		Has Zero been here?
+t063	15.93	20.63		No, not yet. But I've had some news.
+t063	21.25	25.61		Someone saw a huge ship near Planet Black City.
+t063	26.43	31.99		Planet Black City... the planet Emeraldas said / she was going to?
+t063	33.43	39.79		If that huge ship is Zero's and he runs into Emeraldas, / things could get ugly.
+t063	40.43	44.19		I'm in the middle of an experiment, / so I can't leave here.
+t063	44.91	47.15		Could you go and check on things, Harlock?
+t063	48.77	49.35		All right.
+t066	10.81	17.07		ONLY 365 DAYS LEFT UNTIL SHUTDOWN.
+t067	4.39	22.50		I WILL WARP. I WILL WARP TOO.
+t067	23.68	30.00		FULL BODY PRESSURE RISING!
+t067	30.10	36.66		WARP!
+t069	26.28	37.20		Is this really right for Earth?
+t069	37.30	41.00		Am I trying to do the right thing?
+t070	14.00	20.00		What? Defense ships? [CHECK: heard by one model only]
+t070	26.28	30.72		Optical missiles? This isn't a battlefield anymore. / What's going on? [CHECK: heard by one model only]
+t070	32.38	35.18		Move the ship out of firing range. Descend!
+t071	26.20	32.72		My home, my family, my memories... / all of it lies buried here.
+t071	33.00	37.20		Is this really right for Earth?
+t071	37.32	40.92		Am I trying to do the right thing?
+t073	2.07	5.21		Barkeep, any news of Harlock and his crew?
+t073	6.25	10.89		The wanted men? Then that woman knows the most.
+t073	18.02	24.88		Woman, I hear you know about Harlock. / If you know where he is, tell me.
+t073	26.36	30.66		Is that how you ask someone a favor? / What a cheeky man.
+t073	31.32	35.14		Besides, Harlock's head is mine to take.
+t073	36.38	39.74		Say things like that after you've beaten me!
+t074	13.36	17.46		Barkeep, any news of new bounties?
+t074	20.08	28.44		I AM BATTLE ANALYZER. YOU ARE BEAUTIFUL. / LET US MARRY.
+t074	28.68	31.02		What are you saying, you piece of junk?
+t074	31.58	39.00		CAPTURE... MY BRIDE...
+t075	1.35	4.61		Harlock. It's been a long time.
+t075	5.75	6.53		I suppose.
+t075	8.33	11.27		Do you know what I'm doing here?
+t075	13.21	19.61		This city should have perished in ancient times. / But it has not perished.
+t075	20.93	23.85		The true rulers are beginning to be born like this...
+t075	23.91	26.05		What are you getting at, Emeraldas?
+t075	27.51	31.39		Yes, those here are my comrades.
+t075	32.81	36.27		Join us too, Harlock.
+t076	3.67	7.31		Long time no see. So you're a commander now?
+t076	9.31	12.87		What's the idea? This is no place for a fight.
+t076	13.35	14.69		That doesn't matter.
+t076	14.80	19.25		Tochiro, my mission now is to capture you.
+t076	20.87	25.99		Living here, the sarumatake mushrooms grow, / so I never go hungry.
+t076	26.10	29.81		It's fun, like living in a boarding house. / Want to join me?
+t076	31.11	34.23		I'm in no mood for that right now.
+t076	35.27	36.31		No matter what?
+t076	37.37	38.23		No matter what!
+t077	17.62	23.58		Harlock, I'm heading for the Sarumatake Cluster. / I still have work to do.
+t077	25.00	30.88		All right, Tochiro. I'll go looking for the spare parts / and minerals the Arcadia still needs.
+t077	36.35	38.63		Right. Arcadia, launch!
+t078	0.73	4.70		I AM BATTLE ANALYZER, CALLED BATTLIZER.
+t078	4.77	10.57		Hey, what an old-fashioned, unusual robot.
+t078	10.67	15.70		SEARCHING FOR YAMATO...
+t078	15.83	19.20		No, this is Sarumatake.
+t078	19.31	22.47		Besides, Yamato is a legendary space battleship.
+t078	22.67	24.67		You won't find her that easily.
+t078	24.81	31.30		THEN TAKE ME TO THE LARGE MAGEL...
+t078	31.39	34.80		Hey, wait! Something in you is broken!
+t078	34.85	37.61		Ah, what a nuisance.
+t079	1.38	13.36		What the... I thought something had hit a trap, / but it's just a beat-up robot. Useless. / Oh well, time to drown my sorrows.
+t079	14.14	24.10		I AM A GENIUS OF BATTLE. GIVE ME SAKE.
+t079	24.24	27.40		Get lost, robot. You're spoiling my drink.
+t079	27.50	30.08		I WANT IT. I WANT IT. I WANT IT.
+t079	35.28	38.80		Wanna fight, robot?! I'm in a foul mood!
+t080	2.36	4.76		This Galaxy Railway was a fake.
+t080	5.56	7.34		That's right, Emeraldas.
+t080	9.00	13.76		This Galaxy Railway is an imitation, / a fake built by the Metanoids.
+t080	14.94	19.06		They meant to use it as camouflage / to get into Technologia.
+t080	20.48	22.74		I thought it would be something like that.
+t080	24.28	30.14		A Metanoid ship, likely the one that sent out / this fake railway, was found nearby.
+t080	31.16	36.60		Harlock, leave that ship to me.
+t081	8.99	23.89		The Galaxy Railway. Behind its steam-locomotive look, / it holds every latest device: an ultra-modern space / train guarded by an infinite-space track barrier.
+t081	26.49	36.23		It is said to carry you to a planet that gives machine / bodies for free, yet no one who boarded it / has ever come back.
+t083	0.00	1.20		Damn robot.
+t083	1.24	5.12		I AM BATTLIZER.
+t083	9.38	13.10		How did Earth come to this?
+t083	14.20	17.94		Is this the Earth we were trying to protect?
+t083	18.80	21.74		Is following the path of mechanization right?
+t083	23.04	25.92		And I... I...!
+t084	0.80	4.76		Barkeep, an Andromeda Red Bourbon.
+t084	6.14	16.16		Found you, Harlock. There's a bounty on your head. / Coming to Gun Frontier was your bad luck. / Come quietly.
+t084	17.68	23.30		Woman, this is no place to fight. / I'll buy you a milk, so settle down.
+t084	24.40	36.18		Grr! Now you've made me mad. I thought you were / handsome, but what an attitude! You think a woman's / no threat? Step outside, Harlock!
+t085	4.76	15.50		DAYS LEFT UNTIL SHUTDOWN... YAMATO WARPS. / I WILL WARP TOO.
+t085	16.70	23.00		ENGINE PRESSURE RISING.
+t085	23.10	29.80		WARP IN 5 SECONDS. FASTEN YOUR BELTS.
+t086	1.20	7.70		My home, my family, my memories... / all of it lies buried here.
+t086	8.00	12.20		Is this really right for Earth?
+t086	12.32	15.94		Am I trying to do the right thing?
+t086	18.32	25.50		I AM BATTLIZER...
+t086	25.67	29.40		These things again. I've no time for robots.
+t086	29.47	32.93		ANY WHO DO NOT LEAVE WILL BE REMOVED BY FORCE.
+t086	33.01	35.27		Is this another scar of the war?
+t087	3.22	13.04		Planet Great Technologia. A planet of the Rurbais / triple-star system, at the galaxy's rim, toward / the Large Magellanic Cloud.
+t087	14.26	23.20		The heart of space, where those with wills of steel / send out the hope and will to live / to every life form in the universe.
+t087	24.38	31.24		Its absolute air control is so strong that it is / an armored planet no one can touch.
+t089	1.14	3.54		Planet Black City.
+t089	5.06	8.66		A planet of ruins, left by a mysterious ancient / civilization.
+t089	9.64	19.78		When it arose, who built it, and why it perished, / no one knows.
+t089	20.40	25.46		This land, where an advanced civilization must have / flourished in ancient times,
+t089	26.14	31.50		was now a shadow of itself, and should have been / only waiting to return to dust.
+t089	32.88	33.86		But...
+t092	0.00	5.74		Making it here through all that fire... / You're quite the fleet commander.
+t092	5.80	9.46		You're worthy of hiring me.
+t092	10.20	10.84		Who are you?
+t092	11.64	17.00		The name's Heavy Grenadier. Hire me as a mercenary.
+t092	18.48	23.68		We're Earth's regular forces, hunting pirates. / We don't hire outsiders!
+t092	25.98	31.34		Is that so? Then I'll change your mind!
+t093	2.45	11.49		I don't think this settles anything. I'll fight by / my own beliefs. For now, that means beating you.
+t093	13.31	17.41		Farewell, my friend. We'll fight again on the sea / of stars.
+t093	26.29	29.79		I haven't given up on it either. On Earth.
+t094	2.09	21.41		Are you all right, Emeraldas?
+t094	21.50	23.80		I worry about your health.
+t094	23.91	30.31		The same goes for you. A sad fate we share.
+t095	3.16	5.18		A Wine of the Burning Star Sea.
+t095	7.42	17.10		Found you, Emeraldas. There's a bounty on your head. / Coming to Gun Frontier was your bad luck. / Come quietly.
+t095	18.54	22.12		I am more than you can handle.
+t095	22.74	31.60		Hmph. I was being nice, and you got cocky. / You underestimate me. Emeraldas, step outside!
+t096	0.00	3.50		Zero. I've been waiting.
+t096	3.55	4.70		Harlock!
+t096	4.78	7.42		I saw Earth before I came here.
+t096	8.60	13.44		Are you fine serving Machine People / who rule like that?
+t096	14.18	21.48		Call me the Machine People's dog if you want. / I'll capture you. That's my mission.
+t096	23.34	27.00		If your family were alive, would they want...
+t096	27.02	29.40		Shut up, Harlock! Don't talk about that!
+t097	0.48	4.26		The Galaxy Railway. It's going to Technologia.
+t097	6.02	8.30		Could she be on board?
+t097	18.20	20.06		The Galaxy Railway is armed.
+t097	22.20	26.86		Something is wrong. I need to look into this.
+t098	5.44	12.28		For Zero and me alike, Earth today has become / a planet of sad memories.
+t098	13.46	17.14		But we will set it right with our own hands.
+t098	18.16	23.98		Captain, we need a change of air. Let's go to / Heavy Melder and have a good drink.
+t098	25.26	30.98		Good idea, First Mate. Right: Arcadia, launch / for Heavy Melder!
+t099	7.80	18.04		I am Emeraldas. Leaving El Alamein behind, / I headed for Planet Black City as planned.
+t099	20.54	29.92		For writing very like the ancient space-time script / on the Emeraldas had been found there.
+t100	0.00	15.38		Emeraldas... Another me? How amusing. / Are you testing me?
+t100	16.64	28.68		We will reign here. We will rule here. That is why / we came. It is a pact of darkness from long ago.
+t101	1.93	3.51		I am Emeraldas.
+t101	5.13	12.91		I was heading for Planet Black City, where I had once / stopped to solve the mystery of the Emeraldas.
+t101	15.58	21.48		Now I was nearing El Alamein, an Earth forces / supply base on the way.
+t101	25.63	28.65		It should have been just a planet to pass by.
+t102	0.50	5.20		This is no business for a woman. / Just answer what you're asked.
+t102	5.42	10.62		How should I know? Even if I did, / I wouldn't tell the likes of you.
+t102	11.52	14.10		A wasted trip.
+t102	14.16	18.42		Don't underestimate Harlock. / He won't be as easy as me.
+t102	18.42	22.28		I know that better than anyone.
+t102	23.56	23.90		Huh?
+t104	7.75	10.49		I'm an outlaw now, just like you.
+t104	10.60	16.00		But I'll cut my own destiny myself.
+t104	16.17	18.77		When the time comes, we'll meet again.
+t104	19.79	23.51		Farewell, my friends. We'll meet again on the sea / of stars.
+t105	5.86	11.58		Will the day ever come when we understand / the Metanoids?
+t105	13.06	13.62		What is it?
+t105	14.46	24.50		Big trouble, Captain! An Earth fleet is attacking / as it warps out! The flagship's the Fire Dragon. / It's Warrius Zero's fleet!
+t105	24.88	26.40		What?
+t105	26.46	28.98		They must've sniffed out our scrap / with the Metanoids.
+t106	3.81	5.39		I am Emeraldas.
+t106	7.31	9.65		Tochiro was in the Sarumatake Cluster.
+t106	12.11	19.79		In truth, for a certain reason, neither I nor / the Emeraldas liked going near that cluster.
+t106	21.97	27.79		But I had to see Tochiro before I set out.
+t107	2.92	10.00		Here the stars are so dense that spaceships / can hardly navigate,
+t107	10.10	17.66		and mushrooms of unknown kind grow everywhere, / so few people care to come near.
+t107	18.66	22.30		Named after those mushrooms, people call it:
+t107	22.94	25.70		the Sarumatake Globular Cluster.
+t108	3.34	10.00		I AM A GENIUS OF BATTLE, BATTLE ANALYZER.
+t108	10.10	18.00		I HAVE TAKEN THIS PART. I NEED IT FOR REPAIRS.
+t108	18.10	26.46		DO NOT COPY ME. DO NOT COPY ME.
+t110	10.61	22.20		Attacking the Arcadia takes nerve. / Let's go down and have a look.
+t110	22.29	25.95		I'm busy. I'll leave it to you, Captain.
+t112	3.70	11.84		So you are this ship's master. Making imitations, / launching attacks... Are you enjoying yourself?
+t112	12.92	17.70		You're the one who destroyed the imitation / Galaxy Railway I sent.
+t112	18.70	23.72		I will not forgive anyone who toys with / people's hearts that way.
+t112	23.86	26.06		How dare a mere humanoid!
+t113	2.13	5.59		N-NO! CONTROL BALANCER FAILURE!
+t113	8.95	16.19		It fell off the ship. Maybe it really was / a fine robot, loyal to its orders.
+t113	19.25	22.89		If only, someday, it could leap past legend and time / and meet Yamato.
+t114	0.00	9.74		Planet El Alamein. After long years of war, / every living thing on it has vanished.
+t114	10.86	21.64		Only war machines and a supply base remain: / a dead planet where winds of sorrow blow / over a land turned to desert.
+t117	8.84	16.48		Didn't I tell you? Now hold on. I'll fix you up a bit / before you go. You'll be somewhat better.
+t117	17.04	18.22		THANK YOU.
+t117	19.30	25.08		What an odd fellow.
+t120	1.37	5.17		I see, Zero.
+t120	7.11	14.10		I AM BATTLIZER. YOU MAY NOT ENTER HERE. / THIS IS MY TERRITORY.
+t120	14.21	15.25		A patrol robot?
+t120	15.25	21.20		GET OUT. ANY WHO DO NOT LEAVE / WILL BE REMOVED BY FORCE.
+t120	21.25	22.53		What?! This one's built for combat!
+t123	2.50	10.50		Is this the Earth that was once so beautiful? / How terrible.
+t123	10.60	17.00		Won't those rotten fools learn anything from defeat? / Earth today is worse than a garbage dump.
+t123	17.10	22.84		Hmph. But it suits us. / Let's look for the parts the ship needs.
+t124	10.64	11.62		What is it?
+t124	13.58	15.78		Optical missiles...
+t124	15.90	20.20		This could get troublesome.
+t124	20.34	21.82		Let's go down and investigate.
+t125	1.43	5.25		You're the one going home, you fake.
+t125	6.29	12.10		You're nothing but a cog, either.
+t125	12.23	16.10		A robot?
+t125	16.25	21.45		Earth threw me away, and now it trusts things / like these?
+t126	5.27	13.37		Captain, an unknown energy wave was beamed at Black / City, from a point 120 space-km from here.
+t126	14.03	21.65		So they're the ones playing games. Right, let's go / say hello. Arcadia, launch!
+t127	2.62	6.32		I set out to solve the mystery of the Emeraldas.
+t127	6.40	14.20		For that, I must go to the dark zone / ruled by darkness:
+t127	14.32	17.12		to the world of nothing that they rule.
+t127	19.20	22.24		Part of the mystery is surely hidden there.
+t130	0.00	4.88		You're not strong enough yet. / Hiring you is out of the question.
+t130	5.44	8.54		Oh well. I'll look elsewhere.
+t130	8.60	17.66		But you're strong. And you've got guts. / Just like Tochiro.
+t130	18.12	21.00		What? You know Tochiro?!
+t131	2.20	5.72		Nothing much left here, as I thought. Let's go back.
+t131	8.46	10.70		Could this be...
+t131	10.84	12.86		where Zero's family died...?
+t132	6.06	8.12		The Machine People, who sent Zero to hunt us.
+t132	8.20	13.30		And the Earth falling under their rule.
+t132	13.42	15.92		Bitter as it is, I need to see it.
+t132	17.98	21.20		We head for Earth. Arcadia, launch!
+t134	1.91	6.67		Emeraldas, transfer the data from Technologia...
+t134	6.80	9.51		Where is the ship that sent the fake railway?
+t134	12.17	16.83		Yes, that one. 120 space-km from here.
+t134	16.90	20.09		Let's go, Emeraldas.
+t137	7.38	13.22		Gun Frontier. Dangerous, but I just can't hate it.
+t137	14.60	19.96		Right, to the base at El Alamein for supplies. / Fire Dragon, launch!
+t138	2.82	4.08		A copy, as I thought.
+t138	4.20	12.90		The real Emeraldas would never draw her sword on us. / It seems she'd already left.
+t138	13.00	18.96		They must have copied her from that. Whoever they are, / they're playing games.
+t139	0.00	6.62		You're a pretty funny guy. You're a robot, / but I like you. Drink!
+t140	2.13	9.11		I AM BATTLIZER. YOU MAY NOT ENTER HERE. / THIS IS MY TERRITORY.
+t140	9.67	13.49		These things again. I've no time for robots.
+t140	13.51	16.87		ANY WHO DO NOT LEAVE WILL BE REMOVED BY FORCE.
+t140	16.91	19.23		Is this another scar of the war?
+t142	0.54	8.68		You were certainly strong. / But not strong enough to beat me, it seems.
+t142	9.62	17.92		That's Emeraldas for you. Heh, she's strong. / Looks like I picked a fight with the wrong person.
+t143	8.60	11.80		So you've come, fool.
+t143	12.04	15.30		He looks just like me?! What's the meaning of this?!
+t143	15.40	17.14		Win, and I'll tell you.
+t144	3.90	9.30		Damn. I got my ship back, so why do I feel so empty?
+t144	10.82	17.06		Because there's no way to Technologia? / Or is it because of Tochiro and the others?
+t145	4.70	10.86		Watch yourself. Plenty here are after your life.
+t145	14.10	16.54		Thank you, old man.
+t146	0.00	3.16		Whew, finally made it inside!
+t146	4.22	8.90		Hey there, friends too...
+t146	9.01	11.91		Wh-what is this? Stop it, cut it out!
+t146	12.31	14.87		DO NOT MAKE ME ANGRY! / Don't... don't get mad!
+t147	0.00	5.02		I'll tear you to pieces! / Let go of me, you pervert robot!
+t147	5.04	7.12		NOW, LET US MARRY.
+t147	8.34	11.12		Th-this is bad. Time to run.
+t147	11.56	15.54		WAIT! MY BRIDE, YOU WILL NOT ESCAPE!
+t149	0.60	3.96		For Helmazaria's sake, I'll spare you. Begone.
+t149	6.02	14.58		It can't be. A Metanoid, defeated... / Now I understand what my sister meant.
+t150	6.30	11.14		My other self has died.
+t151	5.81	9.99		Will the day ever come when we understand / the Metanoids?
+t152	0.00	5.52		Next time we meet, I'd like to meet / not as enemies, but as friends.
+t152	6.54	13.66		That will never be. Metanoids and humans / don't mix, like oil and water.
+t153	9.28	13.90		I WILL ELIMINATE ANY WHO BLOCK MY PATH.
+t154	8.72	11.00		Tochiro is in the Sarumatake Globular Cluster.
+t154	11.10	13.64		Fire Dragon, launch!
+t155	0.52	2.00		Emeraldas!
+t155	3.26	4.70		I've captured Tochiro!
+t155	4.80	7.14		If you want him back, come out!
+t155	8.84	10.84		If you won't come out, I'm coming in!
+t156	0.36	8.28		A noisy planet as ever. Right, let's head back to / Tochiro's. He may have some news.
+t156	8.40	12.68		Arcadia, launch for the Sarumatake Cluster!
+t158	4.85	10.77		The missile launch site is ahead. Whoever set it / may be there. Let's go see.
+t159	0.34	12.28		Gun Frontier. A lawless land where you need eyes / in the back of your head to get out alive. Out here, / there's no telling what might attack.
+t160	0.67	3.15		Earth has become a terrible planet.
+t161	0.93	2.63		That's for the missiles.
+t161	3.67	10.03		That's Harlock for you. Strong. / That bounty's no joke.
+t162	1.36	7.26		I must set out in earnest to uncover / the secret of the Emeraldas.
+t162	7.40	10.84		It seems the time has come.
+t163	5.46	10.28		Whoever set those missiles seems to be ahead. / Let's go see.
+t164	0.50	1.80		Where are you, Zero?
+t164	2.78	10.02		I'm on deck. The robots will give you a welcome. / Can you make it here, Harlock?
+t165	4.04	9.96		Maybe I'll go there before I set out. / It might help me sort out my feelings.
+t166	2.84	5.04		A hologram copy.
+t166	5.10	9.96		Every clue here has been wiped out by the darkness.
+t167	0.68	2.90		You still need more training, it seems.
+t167	3.16	9.04		Grr! Just you wait! I'll catch you someday!
+t168	1.12	7.74		Gun Frontier. Dangerous as ever. / Best to stay on guard.
+t169	3.04	5.38		DAMAGE SPREADING.
+t170	0.00	3.10		Emeraldas, where are you?
+t170	4.80	7.68		That's odd. Something's not right.
+t171	2.39	6.37		The missile launch site is ahead? Let's go see.
+t172	0.00	2.30		A woman is better off without a gun.
+t172	3.24	6.52		I knew it. Handsome men are strong.
+t174	3.13	5.27		DAMAGE SPREADING!
+t175	0.58	4.44		To Planet Black City. Arcadia, launch!
+t176	0.82	2.96		It's different from when I came before.
+t103	8.41	13.87		YAMATO... YAMATO... YAMATO...

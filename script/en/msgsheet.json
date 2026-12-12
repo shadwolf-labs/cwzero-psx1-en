@@ -1,0 +1,22 @@
+{
+  "_note": "In-game message sheet (stage files 881 891 901 911 924 934 944 954). Keys: tools/msgsheet.py PIECES. GAME OVER and PAUSE are already English and left alone.",
+  "life_big": "LIFE UP (L)",
+  "life_small": "LIFE UP (S)",
+  "sp_stock": "SP STOCK +1",
+  "art_no": "ARCHIVE No.",
+  "get": " GET!",
+  "sub_weapon": "SUB WEAPON +3",
+  "key_item": "KEY ITEM No.",
+  "continue": "Continue?",
+  "quit1": "Quit the game and",
+  "quit2": "return to the title.",
+  "sure": "Is that OK?",
+  "yes": "YES",
+  "no": "NO",
+  "resume": "RESUME",
+  "screen": "SCREEN POS.",
+  "quit": "QUIT GAME",
+  "dpad": "D-pad: move the screen",
+  "circle": "Confirm",
+  "triangle": "Reset to default"
+}

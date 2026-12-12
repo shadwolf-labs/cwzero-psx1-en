@@ -1,0 +1,24 @@
+# English-only copy of script/full/unlock.tsv (the Japanese column is left empty: it is the game's text)
+# Unlock messages, archive file 56 (tools/unlocktext.py): offset, Japanese, English. Shown as 3 lines:
+# mode / name or picture numbers / what happened.
+0000		Space Saga
+0010		is now playable!
+002C		Duel
+0038		Battle Analyzer
+004C		Le Sylviana
+0060		Heavy Grenadier
+0078		Young Harlock
+008C		Lady Emeraldas
+00A4		Great Samurai Tochiro
+00C0		Helmatia
+00D0		Design Archive
+00E0		can now be viewed!
+00FC		No.41,60,61,66,68
+0120		No.19,70
+0134		No.37,40
+0148		No.50,63
+015C		No.45,62
+0170		No.30,64
+0184		No.12,15
+0198		No.7,67
+01AC		No.33,65

@@ -1,0 +1,16 @@
+{
+ "_note": "Duel mode pictures: warrior select (file 981) and VS screens (files 983-1038), tools/duelpics.py. The round label is built by the game as digit cell + 回戦 cell: ordinals + ROUND -> '1st ROUND'.",
+ "banner": "Choose a Warrior",
+ "back": "Back",
+ "ok": "OK",
+ "name.ba": "Battle Analyzer",
+ "name.emeraldas": "Lady Emeraldas",
+ "name.grenader": "Heavy Grenadier",
+ "name.harlock": "Young Harlock",
+ "name.helmatia": "Helmatia",
+ "name.sylviana": "Le Sylviana",
+ "name.tochiro": "Great Samurai Tochiro",
+ "name.zero": "Warrius Zero",
+ "ordinals": ["1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th"],
+ "round": "ROUND"
+}

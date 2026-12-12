@@ -1,0 +1,87 @@
+# English-only copy of script/full/battlevoices.tsv (the Japanese column is left empty: it is the game's text)
+# Battle voice subtitles: voice clips in the sound banks, played by the sound chip (tools/battlesubs.py).
+# bank (VH file; "a/b" = the same clip in both banks: full set for player 1, subset for player 2), clip (sample
+# number), start, end (seconds; empty = the whole clip), Japanese (speech recognition, two models; by ear: to
+# check in review), English (empty = shouts/grunts/laughs without words, or English already: not shown).
+# "[CHECK ...]" after the English = unsure hearing; not shown on screen.
+# Warrius Zero (fights: 0174 player 1 / 0176 player 2; intro: 0178 / 0180)
+0174/0176	2				
+0174/0176	6				How's this!
+0174/0176	7				This is nothing...
+0174	9				There! [CHECK heard ???/??: probably ???]
+0174	10				What!?
+0178	1				This is how I fight!
+0180	1				Anyone who gets in my way goes down!
+# Young Harlock (0182 / 0184; intro 0186 / 0188)
+0182/0184	6				
+0182/0184	7				I'm just getting started!
+0182	8				How's this!
+0182	9				Fire!
+0182	10				Not bad!
+0186	1				One on one, a real duel!
+0188	1				All right, here I come!
+# Great Samurai Tochiro (0190 / 0192; intro 0194 / 0196)
+0190/0192	3				You bastard!
+0190/0192	6				
+0190	7				Why, you...!
+0190	8				I'll do it!
+0190	9				You bastard! [CHECK heard ???/??]
+0190	10				Ow, dammit!
+0192	7				Ow, dammit!
+0194	1				Here I come, you!
+0196	1				Here I go!
+# Helmatia (0198 / 0200; intro 0202 / 0204)
+0198/0200	6				Finishing blow!
+0198/0200	7				Curse you, how dare you...
+0198	8				Vanish! [CHECK heard ??/??]
+0198	9				It's over!
+0198	10				What did you say!?
+0202	1				You think you can beat me?
+0204	1				Don't get cocky, you mere humanoid!
+# Le Sylviana (0206 / 0208; intro 0210 / 0212)
+0206/0208	3				There!
+0206/0208	6				Take this!
+0206/0208	7				You'll pay for that.
+0206	8				That hurts! [CHECK heard ????/??????]
+0206	9				Go!
+0206	10				No way! [CHECK one model only]
+0210	1				Hah, this is easy, so easy. / I'll beat you without even trying.
+0212	1				I'll beat you to a pulp!
+# Heavy Grenadier (0214 / 0216; intro 0218 / 0220)
+0214/0216	4				[CHECK heard ??/(nothing): not shown]
+0214/0216	7				That one hurt.
+0214	9				Carpet bombing!
+0214	10				Not bad at all!
+0218	1				I'll knock you flat!
+0220	1				Fighting is fun!
+# Battle Analyzer / Battlizer (0222 / 0224; intro 0226 / 0228): ALL CAPS, as his other lines
+0222/0224	2				BREAKING DOWN...
+0222/0224	6				KA-BOOM!
+0222/0224	7				REPAIR PROGRAM ACTIVATED!
+0222	8				KA-BOOM! [CHECK one model only]
+0222	9				FIRE!
+0222	10				BRACE FOR SHOCK!
+0226	1				I AM A GENIUS OF BATTLE!
+0228	1				ATTACK PROGRAM ENGAGED!
+# Lady Emeraldas (0230 / 0232; intro 0234 / 0236)
+0230/0232	7				You're good.
+0230	9				Here I go!
+0230	10				What did you say!?
+0234	1				Then here I come.
+0236	1				Prepare yourself.
+# Helmatia, story stage bank 0142
+0142	7				All into darkness...
+0142	8				Be swallowed by the darkness.
+# Story stage bank 0160 (Tochiro's stage)
+0160	8				Don't go opening that on your own!
+0160	18				[CHECK heard ??? (not a real word): not shown]
+0160	20				All right! [CHECK heard ????/????]
+0160	21				[spoken "Power up!" in English: not shown]
+# The Great Master (???, Leiji Matsumoto cameo), bank 0162
+0162	1	0	7.0		Hey, stop squirming. I'm hard at work / on a creation called manga.
+0162	1	7.0			I'm drawing page 19,999,999. / Don't ruin years of hard work.
+0162	2				Anyway, you can't yet understand / how serious a late manuscript is.
+0162	3				Ah, I've got a good idea. Perfect.
+0162	4	0	5.1		Wonderful: a woman of matchless beauty appears, / smiles, and waves goodbye.
+0162	4	5.1			Yes, you gave me the hint. I thank you.
+# Announcer, bank 0172: "Ready", "Go!", "You win!", "You lose" spoken in English: not shown.

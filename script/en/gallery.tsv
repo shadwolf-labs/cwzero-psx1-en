@@ -1,0 +1,137 @@
+# English-only copy of script/full/gallery.tsv (the Japanese column is left empty: it is the game's text)
+# Design Archive + memory card text, archive file 6 (tools/galtext.py). offset, Japanese, English; \n = new line;
+# a leading space = 16 px (centring), letters are 8 px. Empty English = kept.
+0038		Young Harlock
+004C		Lady Emeraldas
+0064		Battle Analyzer
+0078		Warrius Zero
+008C		Metanoid Castle 2
+00A0		Metanoid Castle 1
+00B4		Great Technologia 2
+00CC		Great Technologia 1
+00E4		Great Technologia
+00F8		G.Railway
+0104		Fire Dragon 3
+0114		Fire Dragon 2
+0124		Fire Dragon 1
+0134		Black City 3
+0144		Black City 2
+0154		Black City 1
+0164		Sarumatake Cluster 3
+017C		Sarumatake Cluster 2
+0194		Sarumatake Cluster 1
+01AC		El Alamein 3
+01C4		El Alamein 2
+01DC		El Alamein 1
+01F4		Heavy Melder 3
+020C		Heavy Melder 2
+0224		Heavy Melder 1
+023C		Earth 3
+0248		Earth 2
+0254		Earth 1
+0260		Ending
+0270		Opening
+0280		  No.70\nUnused design\nCobra Gunner
+02AC		  No.69\nUnused design\nCutter Venus
+02E0		   No.68\n Unused design\nLittle Devil Boy
+0314		  No.67\nUnused design\n Pre-Force
+0340		  No.66\nUnused design\nDeath Commander
+036C		  No.65\nUnused design\n Das Gramas
+0398		  No.64\nEarly design\nHeavy Grenadier
+03D0		  No.63\nEarly design\nLe Sylviana
+0400		  No.62\nEarly design\nWarrius Zero
+0430		  No.61\nUnused design\nMachine Plasma
+045C		  No.60\nUnused design\nMachine Dock
+0488		   No.59\nGreat Technologia
+04AC		   No.58\nSarumatake Cluster
+04D0		 No.57\nBlack City
+04E8		  No.56\nHeavy Melder
+050C		No.55\nEarth
+0520		  No.54\nFire Dragon
+0538		  No.53\nFire Dragon
+0550		No.52\nEnemies
+0564		  No.51\nMetanoid Castle
+0584		 No.50\nStar Horse
+05A4		   No.49\nEmeraldas (ship)
+05C4		  No.48\nDeath Shadow
+05E4		No.47\nArcadia
+0604		  No.46\nEscort ship
+061C		  No.45\nFire Dragon
+0634		  No.44\nFire Dragon
+064C		  No.43\n  Bonus\nFlashback 3
+0670		  No.42\n  Bonus\nFlashback 2
+0694		  No.41\n  Bonus\nFlashback 1
+06B8		  No.40\n  Tochiro\nWeapon design
+06EC		  No.39\n  Tochiro\nConcept sketch
+0728		  No.38\n Tochiro\nColor model
+075C		  No.37\n  Tochiro\nFinal design 2
+0790		  No.36\n  Tochiro\nFinal design 1
+07C4		   No.35\n   Tochiro\nMatsumoto original
+0800		  No.34\n Helmatia\nWeapon design
+082C		  No.33\n  Helmatia\nFinal design 2
+0858		  No.32\n  Helmatia\nFinal design 1
+0884		   No.31\n  Helmatia\nMatsumoto original
+08B0		  No.30\nHeavy Grenadier\nWeapon design
+08E4		  No.29\nHeavy Grenadier\nConcept sketch
+091C		  No.28\nHeavy Grenadier\nFinal design 2
+0950		  No.27\nHeavy Grenadier\nFinal design 1
+0984		   No.26\n Heavy Grenadier\nMatsumoto original
+09BC		  No.25\nLe Sylviana\nWeapon design
+09E8		  No.24\n Le Sylviana\nConcept sketch
+0A18		  No.23\nLe Sylviana\nFinal design
+0A44		   No.22\n  Le Sylviana\nMatsumoto original
+0A74		  No.21\nYoung Harlock\nWeapon design
+0AA8		  No.20\nYoung Harlock\nConcept sketch
+0ADC		  No.19\nYoung Harlock\nColor model
+0B10		  No.18\nYoung Harlock\nFinal design
+0B40		   No.17\n Young Harlock\nMatsumoto original
+0B74		  No.16\nLady Emeraldas\nWeapon design
+0BA8		  No.15\nLady Emeraldas\n Color model
+0BDC		  No.14\nLady Emeraldas\nFinal design 2
+0C10		  No.13\nLady Emeraldas\nFinal design 1
+0C44		   No.12\n Lady Emeraldas\nMatsumoto original
+0C7C		   No.11\nBattle Analyzer\nConcept sketch 3
+0CB0		   No.10\nBattle Analyzer\nConcept sketch 2
+0CE4		   No.09\nBattle Analyzer\nConcept sketch 1
+0D18		  No.08\nBattle Analyzer\n Final design
+0D48		   No.07\n Battle Analyzer\nMatsumoto original
+0D7C		  No.06\nWarrius Zero\nWeapon design
+0DB0		  No.05\nWarrius Zero\nConcept sketch
+0DE4		  No.04\nWarrius Zero\nColor model 2
+0E18		  No.03\nWarrius Zero\nColor model 1
+0E4C		  No.02\nWarrius Zero\nFinal design
+0E7C		   No.01\n  Warrius Zero\nMatsumoto original
+0EB0		No.41-43\n Bonus
+0ED0		 No.35-40\nGreat Samurai\n  Tochiro
+0F00		No.31-34\nHelmatia
+0F20		  No.26-30\nHeavy Grenadier
+0F48		 No.22-25\nLe Sylviana
+0F6C		 No.17-21\nYoung Harlock
+0F94		  No.12-16\nLady Emeraldas
+0FBC		  No.07-11\nBattle Analyzer
+0FE4		 No.01-06\nWarrius Zero
+100C		Story Viewer
+101C		 No.62-70\nEarly design
+103C		No.53-61\nStages
+105C		No.44-52\n Mecha
+107C		No.01-43\nCharacters
+1134		! The Memory Card is full.\nPlease insert another\nMemory Card in slot 1.\n(X button: cancel)
+11AC		Overwrite the data\non the Memory Card?
+11E8		Save failed.
+1200		Save complete.
+1218		Saving...\nDo not remove\nthe Memory Card.
+1250		Format failed.
+1268		Format complete.
+1280		Formatting...\nDo not remove\nthe Memory Card.
+12B8		Please insert another\nMemory Card in slot 1.\n(X button: cancel)
+1308		! The Memory Card\nis not formatted.\nFormat it?
+1348		Load failed.\n(X button: cancel)
+137C		Load complete.
+1394		Loading...\nDo not remove\nthe Memory Card.
+13CC		! No data found.\nPlease insert another\nMemory Card in slot 1.\n(X button: cancel)
+1438		! No Memory Card.\nPlease insert a Memory Card\nin slot 1.\n(X button: cancel)
+14A4		Checking...\nDo not remove\nthe Memory Card.
+14DC		Slot 2
+14E8		Slot 1
+14F4		Memory Card slot 1\nMemory Card slot 2
+1524		Save these settings?

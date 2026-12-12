@@ -1,0 +1,350 @@
+{
+ "_note": "Pictures inside compressed packs (tools/lzredraw.py). banners: story chapter title scrolls, file_entry places per name (names as on the story select list).",
+ "banners": {
+  "text": {
+   "melder": "Heavy Melder",
+   "alamein": "El Alamein",
+   "sarumatake": "Sarumatake Cluster",
+   "technologia": "Great Technologia",
+   "black": "Black City",
+   "earth": "Earth"
+  },
+  "places": {
+   "melder": [
+    "0775_04",
+    "0824_04",
+    "0857_02"
+   ],
+   "alamein": [
+    "0778_00",
+    "0811_07",
+    "0830_08",
+    "0847_16"
+   ],
+   "sarumatake": [
+    "0782_02",
+    "0819_05",
+    "0827_02",
+    "0862_00"
+   ],
+   "technologia": [
+    "0792_02",
+    "0805_02"
+   ],
+   "black": [
+    "0785_04",
+    "0815_05",
+    "0866_02"
+   ],
+   "earth": [
+    "0833_04",
+    "0850_08"
+   ]
+  }
+ },
+ "gallery": {
+  "_note": "Design Archive picture N (file 1046+N): name bar text; tags = the small 2-line label (\\\\n = line break) for picture ranges.",
+  "names": [
+   "Warrius Zero",
+   "Warrius Zero",
+   "Warrius Zero",
+   "Warrius Zero",
+   "Warrius Zero",
+   "Warrius Zero",
+   "Battle Analyzer",
+   "Battle Analyzer",
+   "Battle Analyzer",
+   "Battle Analyzer",
+   "Battle Analyzer",
+   "Lady Emeraldas",
+   "Lady Emeraldas",
+   "Lady Emeraldas",
+   "Lady Emeraldas",
+   "Lady Emeraldas",
+   "Young Harlock",
+   "Young Harlock",
+   "Young Harlock",
+   "Young Harlock",
+   "Young Harlock",
+   "Le Sylviana",
+   "Le Sylviana",
+   "Le Sylviana",
+   "Le Sylviana",
+   "Heavy Grenadier",
+   "Heavy Grenadier",
+   "Heavy Grenadier",
+   "Heavy Grenadier",
+   "Heavy Grenadier",
+   "Helmatia",
+   "Helmatia",
+   "Helmatia",
+   "Helmatia",
+   "Great Samurai Tochiro",
+   "Great Samurai Tochiro",
+   "Great Samurai Tochiro",
+   "Great Samurai Tochiro",
+   "Great Samurai Tochiro",
+   "Great Samurai Tochiro",
+   "Flashback 1",
+   "Flashback 2",
+   "Flashback 3",
+   "Fire Dragon",
+   "Fire Dragon",
+   "Fire Dragon Escort Fleet",
+   "Arcadia",
+   "Death Shadow",
+   "Emeraldas (ship)",
+   "Star Horse",
+   "Metanoid Castle",
+   "Enemies",
+   "Fire Dragon",
+   "Fire Dragon",
+   "Earth",
+   "Heavy Melder",
+   "Black City",
+   "Sarumatake Cluster",
+   "Great Technologia",
+   "Machine Dock",
+   "Machine Plasma",
+   "Warrius Zero",
+   "Le Sylviana",
+   "Heavy Grenadier",
+   "Das Gramas",
+   "Death Commander",
+   "Pre-Force",
+   "Little Devil Boy",
+   "Cutter Venus",
+   "Cobra Gunner"
+  ],
+  "tags": {
+   "60-61": "Unused\ndesign",
+   "62-64": "Early\ndesign",
+   "65-70": "Early\ndraft"
+  }
+ },
+ "staff": {
+  "_note": "Ending staff roll, archive file 1117: entry -> one text per 16-pixel row (the game draws whole rows: 128 or 256 px). Names: Western order; readings marked ? in docs/AUDIT.md are best guesses to check. null = keep.",
+  "0": [
+   "Leiji Matsumoto",
+   "Seiji Kawakami",
+   "Naomitsu Abe",
+   "Tsuyoshi Takaya",
+   "Makoto Fujita",
+   "Toshio Yasukouchi",
+   "Izumi Okada",
+   "Masami Kikuchi",
+   "Tomonobu Kagawa",
+   "Satoshi Otani",
+   "Noritaka Kawamoto",
+   "Yuji Sakamoto",
+   "Hiroshi Nishida",
+   "Orie Tsunoda",
+   "Nobuyuki Hayashi",
+   "Katsuyuki Fujita"
+  ],
+  "1": [
+   "Hiroyuki Maruyama",
+   "Lalala~Ryujin",
+   "Piroshiki Tono",
+   "Masahiko Takagi",
+   "Norihiro Furukawa",
+   "Munehiro Nakanishi",
+   "Yoshikazu Kamata",
+   "Tatsuya Ishige",
+   "Toshiyuki Morikawa",
+   "Koichi Yamadera",
+   "Akiko Yajima",
+   "Tessho Genda",
+   "Masako Katsuki",
+   "Naoki Tatsuta",
+   "Keisuke Masunaga",
+   "Toru Nakano"
+  ],
+  "2": [
+   "Isao Sugimoto",
+   "Hiromi Naganawa",
+   "Masahiko Nakata",
+   "Kimitaka Nishio",
+   "Takehiro Matsumoto",
+   "Shanghai Hongqiao Anim.",
+   "Terumi Nishii",
+   "Noriko Sugiyama",
+   "Mariko Aikawa",
+   "Yukie Watanabe",
+   "Chinatsu Ueno",
+   "Masumi Yoshino",
+   "Ayaka Suga",
+   "Yuki Ukai",
+   "Miyoko Nishijima",
+   "Noriko Kai"
+  ],
+  "3": [
+   "Tsuyoshi Moride",
+   "Takehiro Ishikawa",
+   "Eiko Kawabe",
+   "Takakazu Baba",
+   "Tomoki Oda",
+   "Toshiyuki Matsuda",
+   "Taichi Sasaki",
+   "Toyohide Ando",
+   "Takatoshi Abe",
+   "Ikiro Tanaka",
+   "Geki Katsumata",
+   "Hironori Ishikawa",
+   "Ayumi Shinkawa",
+   "Shizuyo Kawasaki",
+   "Masahiko Watanabe",
+   "Toyoda"
+  ],
+  "4": [
+   "Miu",
+   "Yoichiro Kugimiya",
+   "Tsucchii",
+   "Makoto Osaka",
+   "Akira Otsuki",
+   "Seizo Matsutaka",
+   "Yoshihiro Suzuki",
+   "Yoshihisa Nagata",
+   "Shozo Nagaoka",
+   "Masaki Ogata",
+   "ALL CP STAFF",
+   "© Leiji Matsumoto",
+   "NASA",
+   "Reijisha"
+  ],
+  "5": [
+   "Doctor Cereal Nishioka",
+   "Yasunobu Kosokabe",
+   "Yuichi Otani (Peacock)",
+   "Ippei Kobayashi (Peacock)",
+   "Half H.P Studio",
+   "Ashi Productions",
+   "Studio Cockpit",
+   "NASDA (Japan Space Agency)",
+   "ACC Studio"
+  ],
+  "6": [
+   "Katsumi Itabashi",
+   "Noriyasu Murase",
+   "Hiroaki Hosoya",
+   "Junji Muto"
+  ],
+  "7": [
+   "Warrius Zero",
+   "Young Harlock",
+   "Great Samurai Tochiro",
+   "Le Sylviana",
+   "Heavy Grenadier",
+   "Software Manual",
+   "Lady Emeraldas",
+   "Battle Analyzer",
+   "Production & Recording",
+   "Young Harlock",
+   "Great Samurai Tochiro",
+   "Le Sylviana",
+   "Story Animation Staff",
+   "Character Concept",
+   "Character Design",
+   "Special Thanks!"
+  ],
+  "8": [
+   "Original Story",
+   "Director",
+   "Planning",
+   "Graphics",
+   "Programming",
+   "Music & Sound Effects",
+   "Design",
+   "Voice Cast",
+   "Helmatia",
+   "Narration",
+   "Yattaran",
+   "Nanika",
+   "Tori-san",
+   "The Great Master",
+   "Animation Director",
+   "Key Animation"
+  ],
+  "9": [
+   "In-between Check",
+   "In-between Animation",
+   "Color",
+   "Art Director",
+   "Background Art",
+   "Production Assistant",
+   "Publicity",
+   "Materials",
+   "Cooperation",
+   "Chief Director",
+   "Supervision",
+   "Presented by"
+  ],
+  "10": [
+   "Insert Song \"Beyond the Void\"",
+   "Requiem \"BLIND I\"",
+   "Materials & Cooperation"
+  ],
+  "11": [
+   "AG/EG",
+   "Editing",
+   "Lyrics",
+   "Music",
+   "Performance",
+   "Vocals",
+   "Recording",
+   "Mecha Design Assistance"
+  ],
+  "12": "STAFF"
+ },
+ "posters": {
+  "_note": "file_entry: list of [English, size, align, box x0,y0,x1,y1] - the red 宇宙海賊 (space pirate) line of each poster; the handwritten lines under it are scribbles and stay.",
+  "0800_01": [
+   [
+    "SPACE PIRATE EMERALDAS",
+    22,
+    "centre",
+    [
+     146,
+     76,
+     362,
+     112
+    ]
+   ]
+  ],
+  "0844_07": [
+   [
+    "SPACE PIRATE EMERALDAS",
+    11,
+    "right",
+    [
+     0,
+     12,
+     96,
+     31
+    ]
+   ],
+   [
+    "SPACE PIRATE HARLOCK",
+    11,
+    "centre",
+    [
+     198,
+     14,
+     304,
+     32
+    ]
+   ],
+   [
+    "SPACE PIRATE SAMURAI TOCHIRO",
+    11,
+    "left",
+    [
+     412,
+     12,
+     512,
+     31
+    ]
+   ]
+  ]
+ }
+}
