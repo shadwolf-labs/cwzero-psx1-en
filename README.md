@@ -3,6 +3,8 @@
 An English fan translation of *Cosmowarrior Zero* (コスモウォーリアー零, Taito, 2000, SLPM-86484) for the Sony
 PlayStation, by **shadwolf-labs**.
 
+**Also known as:** Cosmo Warrior Zero (Captain Harlock series, Leiji Matsumoto). **Platform:** PlayStation (PS1 / PSX).
+
 **Current version: 1.0** (12 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
