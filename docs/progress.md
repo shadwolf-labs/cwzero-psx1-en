@@ -161,3 +161,13 @@ Next: as before - see the screens built blind in play, then the scene-by-scene r
   from the English-only files gives the identical disc. README with screenshots; repo
   github.com/shadwolf-labs/cwzero-psx1-en, release v1.0.
 Next: fixes from player reports; the [CHECK] battle lines by ear.
+
+## 2026-12-29 - 1.0.1: subtitles on an original PlayStation (user: good; released 2026-12-29)
+- Same fault as a player reported for Macross VF-X 1.0 (black bar, letters missing). Cause and fix: NOTES.md "GPU packet size".
+  Changed: tools/voicesubs.py. On the disc: 1 disc sector (265, the program); everything else is byte-identical to 1.0.
+- Checked: the old and new drawing code give the same rectangles for 701 texts in both screen widths, and nothing is dropped.
+- Played in Beetle PSX changed to lose overflowing words as a console does (story scenes: 160 screens): 1.0 lost 6.4 million
+  words and 64 screens differed; 1.0.1 lost none and every screen is identical to 1.0 in a normal emulator.
+- Not checked: a real console; PCSX-Redux with 1.0.1.
+- New: test_101/ (disc), work/release/Cosmowarrior.Zero.Japan.English.1.0.1.xdelta.
+- User tried test_101 in DuckStation: good.

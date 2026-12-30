@@ -5,7 +5,7 @@ PlayStation, by **shadwolf-labs**.
 
 **Also known as:** Cosmo Warrior Zero (Captain Harlock series, Leiji Matsumoto). **Platform:** PlayStation (PS1 / PSX).
 
-**Current version: 1.0** (12 December 2026). Download it from [Releases](../../releases/latest).
+**Current version: 1.0.1** (29 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
 
@@ -40,7 +40,7 @@ romanization.
 ## Patching
 
 The patch is for the Redump dump `Cosmowarrior Zero (Japan).bin` (one track). Apply
-`Cosmowarrior.Zero.Japan.English.1.0.xdelta` to the `.bin` with
+`Cosmowarrior.Zero.Japan.English.1.0.1.xdelta` to the `.bin` with
 [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or xdelta3. Keep the patched file's name as it was
 (or edit the `.cue` to match), next to the original `.cue`. The patch refuses a file that is not the right dump.
 Tested with Delta Patcher.
@@ -51,11 +51,11 @@ Checksums before patching (Redump):
 |---|---|---|---|---|
 | Cosmowarrior Zero (Japan).bin | 579,737,424 | 9CFF4EF7 | adbc77f70364e8fbeb768d03476744a0 | 8a9b4a9fab2f674c0e618cb5f38516d8cf5b8e5b |
 
-After patching (English 1.0):
+After patching (English 1.0.1):
 
 | File | Size | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
-| Cosmowarrior Zero (Japan).bin | 579,812,688 | 3F7D455D | 4cd99b3cce791a7c93496a93536d9174 | 6fae83c4a540be2050bbe8054b70422fcf0e7b2e |
+| Cosmowarrior Zero (Japan).bin | 579,812,688 | FE4BA26A | 41bfdc6eda1842f02c29d79833e7ec74 | 076392e6d365323f879a503b1d1884afe3143878 |
 
 The patched game is meant to run on a real PlayStation; it was tested in PCSX-Redux and DuckStation.
 
@@ -89,4 +89,7 @@ affiliated with the rights holders. Please own the original game.
 
 ## Version history
 
+- **1.0.1** (2026-12-29): fixes story-scene and battle voice subtitles that could show only a black
+  box with missing text on an original PlayStation. Apply this patch to the original Japanese disc, not to a disc
+  already patched with 1.0.
 - **1.0** (2026-12-12): first release.

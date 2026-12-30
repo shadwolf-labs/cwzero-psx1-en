@@ -6,6 +6,7 @@
 *.xdelta
 *.xdelta.tmp
 /test_*/
+/Play *.bat
 # Anything extracted from the disc, and analysis output (dumps, screenshots, audio, transcripts)
 /work/
 /captures/

@@ -151,3 +151,10 @@ drops/repeats frames, so time by the header's frame number, not by counting stri
   ($80080C84). The DrawOTag hook shows them when no XA card is due. Checked in Redux (captures/t17bv) and
   DuckStation (captures/ds_t17duel, tools/ds_duel.py).
 - Redux write breakpoints (kind "Write") never fired in this setup; exec breakpoints on the store instructions work.
+
+## GPU packet size (1.0.1, 2026-12-29)
+- A display-list packet may hold at most 16 words, the GPU's command buffer. While the GPU is busy (our black box) a real
+  console loses the words beyond it; PCSX-Redux and DuckStation forgive this. 1.0 packed up to 252 words (84 rectangles)
+  into one packet, so on an original PlayStation much of the text could be missing. EMIT now closes a packet after 15 words
+  (5 rectangles). That needs one more word per 5 rectangles; EMIT silently drops letters when the packet space is full, so
+  check the busiest text after any change.
